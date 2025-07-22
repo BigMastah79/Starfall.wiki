@@ -1,0 +1,2 @@
+<img width="900" height="150" alt="image" src="https://github.com/user-attachments/assets/9bfc9998-151c-4c47-a1a0-1167f542624b" />
+Welcome to the Starfall Wiki! This wiki will not have pages created by me (BigMastah) as everything is intended to be able to be discovered naturally in the pack, but feel free to create and edit pages for content! I will provide moderation and quality control but nothing else.
